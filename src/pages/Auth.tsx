@@ -218,7 +218,7 @@ export default function Auth() {
       <div className="w-full max-w-md animate-fade-in">
         {/* Logo */}
         <div className="text-center mb-8">
-          <img src="/logo.png" alt="نظام إدارة المباني" className="w-24 h-24 mx-auto mb-4 object-contain" />
+          <img src="logo.png" alt="نظام إدارة المباني" className="w-24 h-24 mx-auto mb-4 object-contain" />
           <h1 className="text-2xl font-bold text-foreground">نظام إدارة المباني</h1>
           <p className="text-muted-foreground mt-2">إدارة شاملة وسهلة لعقاراتك</p>
         </div>
